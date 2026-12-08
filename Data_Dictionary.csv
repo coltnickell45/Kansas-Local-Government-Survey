@@ -1,0 +1,21 @@
+Variable,Description,Data_Type,Accepted_Values,Original_Source,Missing_Value_Handling
+respondent_id,Unique respondent identifier,Identifier,Unique ID,Generated,Missing values retained; no imputation
+survey_source,Original survey source,Categorical,ARISE; CivicPulse,Both surveys,Missing values retained; no imputation
+survey_year,Year the survey was conducted,Integer,2023; 2025,Both surveys,Missing values retained; no imputation
+government_type,Type of local government,Categorical,Municipality; County; Special District,ARISE city survey; CivicPulse Govtype,Missing values retained; no imputation
+respondent_role,Position or role of the survey respondent,Categorical,Original respondent role categories,ARISE RecipientLastName; CivicPulse respondent role,Missing values retained; no imputation
+jurisdiction_fips,Geographic identifier for the jurisdiction,String,7-digit place FIPS where applicable,ARISE ExternalReference; CivicPulse stpl_fips,Missing values retained; no imputation
+workforce_challenge,Difficulty maintaining a sufficient workforce,Ordinal,1 = Not at all challenging; 5 = Extremely challenging,ARISE Q8; CivicPulse Workforce_SC,Missing values retained; no imputation
+fiscal_condition,Overall fiscal condition of the government,Ordinal,1 = Very poor; 5 = Excellent,ARISE Q119; CivicPulse Condition_SC,Missing values retained; no imputation
+tenure,Length of respondent employment or service,Ordinal,1 = Under 1 year; 2 = 1-5 years; 3 = 5-10 years; 4 = 10-15 years; 5 = Over 15 years,ARISE Q29; CivicPulse Tenure_SC,Missing values retained; no imputation
+education,Highest level of education attained,Ordinal,"1 = High school or less; 2 = Some college, associate or trade school; 3 = Bachelors level; 4 = Graduate degree",ARISE Q30; CivicPulse Education_SC,Missing values retained; no imputation
+early_warning,Early warning systems available within the jurisdiction,Binary,0 = Not available; 1 = Available,ARISE Q9_Early warning; CivicPulse Services_GR_early,Missing values retained; no imputation
+backup_electricity,Backup electricity available within the jurisdiction,Binary,0 = Not available; 1 = Available,ARISE Q9_Backup electric; CivicPulse Services_GR_backup,Missing values retained; no imputation
+evacuation_plan,Evacuation routes or plans available within the jurisdiction,Binary,0 = Not available; 1 = Available,ARISE Q9_Evacuation route or plan; CivicPulse Services_GR_evac,Missing values retained; no imputation
+utility_assistance,Financial assistance to prevent utility shut-offs available within the jurisdiction,Binary,0 = Not available; 1 = Available,ARISE Q9_Financial assistance for low-income shut-offs; CivicPulse Services_GR_financial,Missing values retained; no imputation
+heating_cooling,Heating and cooling stations available within the jurisdiction,Binary,0 = Not available; 1 = Available,ARISE Q9_Heating or cooling stations; CivicPulse Services_GR_heating,Missing values retained; no imputation
+early_warning_municipal,Early warning systems provided by the municipality itself,Binary,0 = Not municipally provided; 1 = Municipally provided,CivicPulse Services_GR_early; ARISE not applicable,Missing values retained; no imputation
+backup_electricity_municipal,Backup electricity provided by the municipality itself,Binary,0 = Not municipally provided; 1 = Municipally provided,CivicPulse Services_GR_backup; ARISE not applicable,Missing values retained; no imputation
+evacuation_plan_municipal,Evacuation routes or plans provided by the municipality itself,Binary,0 = Not municipally provided; 1 = Municipally provided,CivicPulse Services_GR_evac; ARISE not applicable,Missing values retained; no imputation
+utility_assistance_municipal,Financial assistance to prevent utility shut-offs provided by the municipality itself,Binary,0 = Not municipally provided; 1 = Municipally provided,CivicPulse Services_GR_financial; ARISE not applicable,Missing values retained; no imputation
+heating_cooling_municipal,Heating and cooling stations provided by the municipality itself,Binary,0 = Not municipally provided; 1 = Municipally provided,CivicPulse Services_GR_heating; ARISE not applicable,Missing values retained; no imputation
