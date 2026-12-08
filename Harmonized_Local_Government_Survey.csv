@@ -1,0 +1,445 @@
+respondent_id,survey_source,survey_year,government_type,respondent_role,jurisdiction_fips,workforce_challenge,fiscal_condition,tenure,education,early_warning,early_warning_municipal,backup_electricity,backup_electricity_municipal,evacuation_plan,evacuation_plan_municipal,utility_assistance,utility_assistance_municipal,heating_cooling,heating_cooling_municipal
+R_2sQNn7iItA9jdBn,ARISE,2023,Municipality,chief administrator,2079950,3.0,3.0,2.0,4.0,0.0,,1.0,,0.0,,0.0,,0.0,
+R_2Qyp1YFLCR17M9C,ARISE,2023,Municipality,chief administrator,2061250,4.0,4.0,2.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2aQAihYklmvMFey,ARISE,2023,Municipality,chief administrator,2005600,5.0,4.0,5.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_6sTVkGKJ3zy6aPL,ARISE,2023,Municipality,chief administrator,2034300,3.0,3.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_3sddVtnZ4CSdNk0,ARISE,2023,Municipality,chief administrator,2053225,3.0,3.0,3.0,4.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_6rJcm8ogIlPJI2J,ARISE,2023,Municipality,chief administrator,2032575,2.0,5.0,5.0,2.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3PUjNBBpj3yrvka,ARISE,2023,Municipality,chief administrator,2007650,1.0,3.0,2.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2OGOtQW9DtiWfnH,ARISE,2023,Municipality,chief administrator,2035750,5.0,4.0,3.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1LLOnAtJyQWErVx,ARISE,2023,Municipality,chief administrator,2020075,4.0,4.0,3.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_3ekoeIhqmFWMwsN,ARISE,2023,Municipality,Planning,2053725,2.0,3.0,3.0,3.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_1EgJ0DH7SlhWPY5,ARISE,2023,Municipality,public works director,2077500,3.0,3.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_xgbCMrrqS8p2Y6t,ARISE,2023,Municipality,Planning,2036000,5.0,1.0,2.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_2cinsLh2yY5ofqz,ARISE,2023,Municipality,Planning,2052275,4.0,2.0,3.0,3.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_1q9AiNy7Fb6m5Sc,ARISE,2023,Municipality,Planning,2002300,4.0,3.0,5.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2EGj2Dfjeyibejb,ARISE,2023,Municipality,Planning,2043950,4.0,5.0,3.0,2.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_2OHH6yoEusBBZXU,ARISE,2023,Municipality,Planning,2039825,5.0,4.0,3.0,1.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_yWmAnZmM4PZhCJr,ARISE,2023,Municipality,public works director,2053450,2.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_1ClkurtyDDqMvUe,ARISE,2023,Municipality,public works director,2002675,4.0,3.0,2.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_eS7LrUyreCKBGg1,ARISE,2023,Municipality,chief administrator,2015200,5.0,4.0,3.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1CJUCA2UQMkngnj,ARISE,2023,Municipality,Planning,2024000,3.0,3.0,2.0,2.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_2aslKh4ZOvn9WCG,ARISE,2023,Municipality,Planning,2039350,3.0,5.0,2.0,4.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_324Q6PXWwJ1nhFw,ARISE,2023,Municipality,public works director,2022700,2.0,5.0,5.0,2.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_1eFgfIN2jLmLzPG,ARISE,2023,Municipality,chief administrator,2017800,3.0,4.0,4.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_3PFfWbfGzhRxyyk,ARISE,2023,Municipality,public works director,2018500,4.0,4.0,3.0,1.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_24vo6pWlsAvJJye,ARISE,2023,Municipality,chief administrator,2002375,2.0,4.0,2.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1gGzUrz4A1uzevA,ARISE,2023,Municipality,chief administrator,2076475,4.0,3.0,1.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1dt5MjRFgU5l4Qh,ARISE,2023,Municipality,Planning,2033875,4.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_SOFaTiNLg28L6tr,ARISE,2023,Municipality,Planning,2002900,4.0,3.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1gHqDX78hvaPKM8,ARISE,2023,Municipality,Planning,2005775,3.0,5.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_1nQ1imTuxw3qiCU,ARISE,2023,Municipality,chief administrator,2039350,3.0,5.0,5.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_10OYNtpzuEI35N4,ARISE,2023,Municipality,chief administrator,2052000,2.0,3.0,3.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_ueMxv32kNiPsxjj,ARISE,2023,Municipality,chief administrator,2045050,2.0,4.0,3.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_2w4AL5LauJDTwxl,ARISE,2023,Municipality,public works director,2007650,4.0,3.0,2.0,3.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_2z8Q0RcpYIbLw9Q,ARISE,2023,Municipality,chief administrator,2009400,2.0,4.0,5.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_b2PQbFvGJ37peIp,ARISE,2023,Municipality,public works director,2053550,5.0,4.0,5.0,3.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3eqQ6zTxboZqXP0,ARISE,2023,Municipality,Planning,2054675,5.0,4.0,4.0,3.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_1N3mA1SUjpkVpJv,ARISE,2023,Municipality,Planning,2037075,3.0,5.0,2.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2tGxATa9hkE0xYJ,ARISE,2023,Municipality,public works director,2039825,4.0,4.0,5.0,1.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_VPvQsJefpiG2LvP,ARISE,2023,Municipality,public works director,2017225,3.0,2.0,1.0,1.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_Br1K1Rs9oR7oPxD,ARISE,2023,Municipality,public works director,2035600,3.0,4.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_10ZaAycUs26WGDZ,ARISE,2023,Municipality,public works director,2013275,5.0,5.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_1Lihd4ziC60TASs,ARISE,2023,Municipality,chief administrator,2039075,3.0,5.0,1.0,4.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_1AOvJsc0kAMvvDb,ARISE,2023,Municipality,public works director,2035750,5.0,4.0,5.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1LT0JJFT3zMZYpc,ARISE,2023,Municipality,chief administrator,2009900,4.0,3.0,3.0,1.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_r1kBQBj0Zk7K52N,ARISE,2023,Municipality,public works director,2036225,5.0,3.0,4.0,2.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_2saMp9SHyjKHVOs,ARISE,2023,Municipality,chief administrator,2018050,4.0,4.0,2.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_4ZK4raEa74f2dOh,ARISE,2023,Municipality,public works director,2055675,4.0,4.0,3.0,3.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_1N8kn2KiVLHH8Fi,ARISE,2023,Municipality,public works director,2056025,4.0,5.0,4.0,4.0,1.0,,0.0,,0.0,,1.0,,1.0,
+R_3k6w8zgtUU7owoL,ARISE,2023,Municipality,chief administrator,2021275,2.0,4.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_1LXudfFhoRJIg2v,ARISE,2023,Municipality,chief administrator,2038700,3.0,5.0,3.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_3dXuX3taKkFqVA9,ARISE,2023,Municipality,Planning,2026875,3.0,3.0,1.0,1.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_RgxIb5HxBDSMtyh,ARISE,2023,Municipality,chief administrator,2064500,3.0,5.0,1.0,4.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_3LhuPdmqx9oaZpj,ARISE,2023,Municipality,chief administrator,2021675,,,,,,,,,,,,,,
+R_1GIJMaXnwIUi0cx,ARISE,2023,Municipality,Planning,2003300,4.0,3.0,2.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_wME5PZITnRkvaCZ,ARISE,2023,Municipality,chief administrator,2001800,3.0,5.0,4.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1jZCBy3JEOpjKQL,ARISE,2023,Municipality,chief administrator,2000125,4.0,3.0,2.0,3.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_1rozwjS4sQoHTl4,ARISE,2023,Municipality,chief administrator,2002375,4.0,4.0,2.0,4.0,0.0,,0.0,,0.0,,0.0,,1.0,
+R_3ER1IdNZftfmVej,ARISE,2023,Municipality,Planning,2053550,5.0,4.0,3.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1QscWBrcYbIo6wT,ARISE,2023,Municipality,chief administrator,2052800,2.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_bjVHtck4K72qoxP,ARISE,2023,Municipality,chief administrator,2039150,5.0,4.0,4.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2723QutXGM7wds9,ARISE,2023,Municipality,public works director,2048900,4.0,3.0,5.0,3.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3PzZIlKYgRRlebM,ARISE,2023,Municipality,chief administrator,2033250,5.0,3.0,2.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_25RcDYzA23igswG,ARISE,2023,Municipality,public works director,2061825,2.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2S3obRcdmIWhvhi,ARISE,2023,Municipality,chief administrator,2041375,4.0,4.0,2.0,4.0,1.0,,0.0,,1.0,,0.0,,1.0,
+R_2tmPJNLrvCZRzdj,ARISE,2023,Municipality,public works director,2001350,4.0,4.0,5.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_11YBAi58zDxxOvP,ARISE,2023,Municipality,chief administrator,2078050,5.0,1.0,2.0,3.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2t6a63HJ0nI8OUC,ARISE,2023,Municipality,chief administrator,2001550,2.0,3.0,4.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2fvoJGVBkIpSuCY,ARISE,2023,Municipality,public works director,2002300,3.0,3.0,5.0,1.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_1Lkat4qFgOVO17R,ARISE,2023,Municipality,Planning,2061825,4.0,4.0,3.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2c0Gqogmv42uCo0,ARISE,2023,Municipality,Planning,2055100,3.0,3.0,3.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2TL8nsJi4fQz1IT,ARISE,2023,Municipality,chief administrator,2036950,4.0,4.0,3.0,4.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_3psSsvFGAmhUcri,ARISE,2023,Municipality,Planning,2015200,4.0,5.0,5.0,1.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1mDh7tiIHwg7dkI,ARISE,2023,Municipality,chief administrator,2033450,4.0,2.0,3.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2qyLWBk3iwfkWI1,ARISE,2023,Municipality,Planning,2046000,5.0,5.0,5.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_29s4gZX2ZhPH07K,ARISE,2023,Municipality,public works director,2031125,4.0,4.0,5.0,1.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2Yy9SnJQkFjyL43,ARISE,2023,Municipality,Planning,2001800,4.0,4.0,5.0,2.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_3PctIFHtKtCAc4F,ARISE,2023,Municipality,public works director,2024575,4.0,4.0,2.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_VX3lrGoGWNaznC9,ARISE,2023,Municipality,chief administrator,2010375,4.0,1.0,2.0,4.0,1.0,,0.0,,1.0,,0.0,,1.0,
+R_24l00OAfrc7QdO9,ARISE,2023,Municipality,Planning,2005500,3.0,2.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2CN7zKEiE4sXudt,ARISE,2023,Municipality,public works director,2015900,4.0,3.0,2.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_3HUiUMO8qk1mPtX,ARISE,2023,Municipality,public works director,2028675,4.0,4.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_9yLSNJ1x2bHUAut,ARISE,2023,Municipality,public works director,2052000,2.0,3.0,5.0,1.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_xzon0dfycTU7hZf,ARISE,2023,Municipality,Planning,2033625,4.0,3.0,5.0,2.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_xEDwX1DVKXesVFf,ARISE,2023,Municipality,Planning,2021275,4.0,4.0,3.0,4.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_39lswEpPdcdjG5H,ARISE,2023,Municipality,chief administrator,2033625,,,,,,,,,,,,,,
+R_3frZPaB6bASq4Gn,ARISE,2023,Municipality,chief administrator,2049925,3.0,5.0,5.0,4.0,1.0,,0.0,,1.0,,1.0,,0.0,
+R_1jGQnpvlIBhiYy2,ARISE,2023,Municipality,Planning,2069850,4.0,5.0,5.0,,1.0,,1.0,,1.0,,0.0,,0.0,
+R_b7M8HB6ZPU3Rfix,ARISE,2023,Municipality,chief administrator,2068200,3.0,4.0,2.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_aaPjAEWt4Vo582J,ARISE,2023,Municipality,public works director,2064500,4.0,5.0,3.0,3.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_3dQ7QbZAahVPqYJ,ARISE,2023,Municipality,chief administrator,2033425,3.0,4.0,5.0,4.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_3DwncM2n0HABGU5,ARISE,2023,Municipality,public works director,2004400,3.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_2ASBzeUxuOFCPjo,ARISE,2023,Municipality,public works director,2057625,5.0,3.0,5.0,2.0,0.0,,1.0,,0.0,,0.0,,1.0,
+R_3DtIlgn07KjewSh,ARISE,2023,Municipality,public works director,2033875,4.0,3.0,2.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_1rknIRl1CUJYRCH,ARISE,2023,Municipality,Planning,2021675,3.0,4.0,4.0,4.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_UAtB8YcuxNqIzn3,ARISE,2023,Municipality,chief administrator,2061400,3.0,4.0,5.0,1.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_3Piz0Gm6vyPodyd,ARISE,2023,Municipality,Planning,2038650,4.0,4.0,1.0,4.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_30vnXz14UCKKtfH,ARISE,2023,Municipality,public works director,2006125,4.0,1.0,2.0,3.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_1GZZL7TYeJb4ZDI,ARISE,2023,Municipality,chief administrator,2036000,4.0,2.0,4.0,3.0,1.0,,0.0,,1.0,,1.0,,1.0,
+R_sL7XUEdI3qWGeel,ARISE,2023,Municipality,chief administrator,2065600,5.0,5.0,2.0,3.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_2YbMgfJJD9HwAQT,ARISE,2023,Municipality,chief administrator,2054450,5.0,5.0,2.0,4.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_8umnTI4RsrCRAFH,ARISE,2023,Municipality,Planning,2047225,3.0,3.0,2.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_1d6mRxhopaltBey,ARISE,2023,Municipality,Planning,2025100,2.0,4.0,1.0,1.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_2ypTcagsz7yFd7C,ARISE,2023,Municipality,Planning,2003900,3.0,3.0,2.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1LIrP44yKclCUSz,ARISE,2023,Municipality,chief administrator,2001675,2.0,4.0,3.0,2.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_0oFSAjMBgLOcPm1,ARISE,2023,Municipality,chief administrator,2043525,4.0,3.0,1.0,4.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_3aXfvT3Adq1pfB7,ARISE,2023,Municipality,public works director,2043950,3.0,4.0,3.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_2zFOuheaY9sM3NN,ARISE,2023,Municipality,chief administrator,2028675,3.0,4.0,5.0,4.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_2pY3KWRgMiiFyVb,ARISE,2023,Municipality,public works director,2055100,5.0,3.0,2.0,2.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_2Yr0xvdfkrUAS9c,ARISE,2023,Municipality,public works director,2030725,2.0,4.0,3.0,2.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_1ILVWp7paAyfQrJ,ARISE,2023,Municipality,chief administrator,2015925,3.0,4.0,4.0,2.0,1.0,,0.0,,0.0,,1.0,,1.0,
+R_1HcqPst7cN5xGAD,ARISE,2023,Municipality,public works director,2005500,2.0,4.0,4.0,1.0,0.0,,1.0,,0.0,,0.0,,0.0,
+R_dgJOatX8yF7cOhH,ARISE,2023,Municipality,chief administrator,2025425,3.0,5.0,3.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_1F50uPB3HcadUdZ,ARISE,2023,Municipality,Planning,2007975,3.0,4.0,2.0,3.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_1kNTHk9NTmLmYmm,ARISE,2023,Municipality,Planning,2041465,1.0,3.0,2.0,2.0,0.0,,0.0,,0.0,,0.0,,1.0,
+R_1C762yDTVI5QLGd,ARISE,2023,Municipality,public works director,2071000,5.0,3.0,1.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3g77sLUIVroDEjY,ARISE,2023,Municipality,chief administrator,2073775,1.0,5.0,3.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_zSRIafWyuc4kq65,ARISE,2023,Municipality,public works director,2054675,5.0,3.0,5.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2ta7ebEv9TntAD3,ARISE,2023,Municipality,Planning,2012500,4.0,4.0,5.0,2.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_Qb4jKvBOWjBFbSp,ARISE,2023,Municipality,public works director,2061400,3.0,3.0,5.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2P0FPg1HHso3MpZ,ARISE,2023,Municipality,chief administrator,2003100,5.0,1.0,2.0,4.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_2zCqSTgP08pARD5,ARISE,2023,Municipality,public works director,2079950,3.0,3.0,5.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2UbJLCUcv8aFccb,ARISE,2023,Municipality,public works director,2024850,3.0,3.0,5.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1nOU8K3rpEjkDtV,ARISE,2023,Municipality,Planning,2053200,2.0,4.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_RCu3ISWAPYeuYi5,ARISE,2023,Municipality,chief administrator,2037575,3.0,5.0,2.0,2.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_28Y94xBM2BQKQPn,ARISE,2023,Municipality,chief administrator,2003250,3.0,4.0,4.0,2.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_1Iz79bbR3J5x9X6,ARISE,2023,Municipality,chief administrator,2031675,2.0,3.0,2.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_O3vwERPmoo1TAeR,ARISE,2023,Municipality,chief administrator,2038650,5.0,5.0,3.0,4.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_QmPSflqkflKpTPj,ARISE,2023,Municipality,chief administrator,2062500,2.0,5.0,,,1.0,,0.0,,0.0,,0.0,,1.0,
+R_1gv9sZfk8ooZ9m2,ARISE,2023,Municipality,Planning,2056150,3.0,4.0,,,1.0,,0.0,,1.0,,0.0,,0.0,
+R_3hyjdV7slZFGpL1,ARISE,2023,Municipality,Planning,2064500,5.0,5.0,5.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1eVLpB6ICsUMTvM,ARISE,2023,Municipality,chief administrator,2002300,3.0,5.0,2.0,2.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3Do2pmwgaZWNAS2,ARISE,2023,Municipality,chief administrator,2057575,4.0,5.0,5.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_2zuPJIWFMqUUD5f,ARISE,2023,Municipality,chief administrator,2041300,4.0,4.0,,,1.0,,0.0,,1.0,,0.0,,0.0,
+R_1itxoPxnfKCvA6m,ARISE,2023,Municipality,chief administrator,2051825,4.0,4.0,2.0,3.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2EgibPscQ6nmg4k,ARISE,2023,Municipality,Planning,2025425,,,,,,,,,,,,,,
+R_2S2gFvMjPNUYYIS,ARISE,2023,Municipality,public works director,2053325,,,,,,,,,,,,,,
+R_2s5fCtlRzk3RuOC,ARISE,2023,Municipality,public works director,2025375,3.0,,,,,,,,,,,,,
+R_31SNgbpWVHBPRBj,ARISE,2023,Municipality,public works director,2012500,,,,,,,,,,,,,,
+R_2SqKoC8YvJsew35,ARISE,2023,Municipality,public works director,2031400,,,,,,,,,,,,,,
+R_5d8Pr4SzaYH18C5,ARISE,2023,Municipality,Planning,2038700,3.0,,,,,,,,,,,,,
+R_1DnXbrHt6JifwMA,ARISE,2023,Municipality,Planning,2039550,,,,,,,,,,,,,,
+R_2TLjb6peZGx1EnH,ARISE,2023,Municipality,public works director,2017850,3.0,3.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_24oUSxuKPCGAwRj,ARISE,2023,Municipality,chief administrator,2026875,2.0,3.0,,,1.0,,1.0,,1.0,,0.0,,0.0,
+R_3y3L0ZHDjWrrxrA,ARISE,2023,Municipality,Planning,2044200,4.0,4.0,5.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_3ZO50Bx1tu4wuZ3,ARISE,2023,Municipality,Planning,2073250,,,,,,,,,,,,,,
+R_3G3z2QEEsbK6WtL,ARISE,2023,Municipality,Planning,2014600,3.0,4.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1K1HT7u8kIIgUlP,ARISE,2023,Municipality,Planning,2020075,4.0,4.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_263Aw7iW0QjKJ99,ARISE,2023,Municipality,Planning,2000125,,,,,,,,,,,,,,
+R_1Cyfauk3y9KW9SI,ARISE,2023,Municipality,public works director,2080700,,,,,,,,,,,,,,
+R_5cgjMUKauj9Xg1H,ARISE,2023,Municipality,chief administrator,2076050,,,,,,,,,,,,,,
+R_2311SfCkSzyTFHG,ARISE,2023,Municipality,chief administrator,2013925,3.0,,,,1.0,,1.0,,1.0,,1.0,,0.0,
+R_3pnGoNFbINfAWA8,ARISE,2023,Municipality,Planning,2026300,,,,,,,,,,,,,,
+R_1lykVs5Ki0IgasE,ARISE,2023,Municipality,chief administrator,2062175,4.0,4.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_3kk3aRg05LwhZjr,ARISE,2023,Municipality,public works director,2062200,3.0,4.0,,,1.0,,1.0,,0.0,,1.0,,0.0,
+R_5lPL4Aee8cO5XBr,ARISE,2023,Municipality,public works director,2063600,5.0,5.0,5.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_3Ld7P5t04z4FrzF,ARISE,2023,Municipality,chief administrator,2057000,4.0,5.0,,,1.0,,1.0,,1.0,,0.0,,1.0,
+R_5LNkvcqLtGcbNIJ,ARISE,2023,Municipality,public works director,2033350,4.0,4.0,3.0,2.0,0.0,,1.0,,0.0,,0.0,,0.0,
+R_29dm4RYoRLOglAv,ARISE,2023,Municipality,public works director,2038900,4.0,,,,,,,,,,,,,
+R_2BznwOdvHZzK26C,ARISE,2023,Municipality,public works director,2031600,4.0,,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_7f7Mf7B9Q2zB33J,ARISE,2023,Municipality,chief administrator,2051225,3.0,5.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_3R9rnHdz160jY8J,ARISE,2023,Municipality,chief administrator,2017225,3.0,4.0,4.0,2.0,1.0,,0.0,,1.0,,1.0,,0.0,
+R_3f5Qje3QtNXFcjL,ARISE,2023,Municipality,Planning,2079000,4.0,4.0,1.0,4.0,1.0,,0.0,,1.0,,1.0,,1.0,
+R_26m2qAbx1Gy4xkd,ARISE,2023,Municipality,Planning,2004400,5.0,,,,1.0,,0.0,,0.0,,1.0,,0.0,
+R_723stuE3heBnNlf,ARISE,2023,Municipality,chief administrator,2024575,4.0,3.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_1isWkhk5RrY3iH6,ARISE,2023,Municipality,Planning,2035450,,,,,,,,,,,,,,
+R_21nQuQkp4J8kG3p,ARISE,2023,Municipality,chief administrator,2062025,5.0,4.0,,,1.0,,1.0,,0.0,,1.0,,0.0,
+R_3irMTjR33moqZI4,ARISE,2023,Municipality,public works director,2046000,,,,,,,,,,,,,,
+R_2eVbqdGnyWnmXEf,ARISE,2023,Municipality,Planning,2080700,,,,,1.0,,1.0,,1.0,,1.0,,0.0,
+R_3s4WVmpcEdAnlpr,ARISE,2023,Municipality,chief administrator,2026725,,,,,,,,,,,,,,
+R_PBtEcFMcueOZcyt,ARISE,2023,Municipality,public works director,2062700,4.0,,,,,,,,,,,,,
+R_3LpYmiECT0eQ766,ARISE,2023,Municipality,chief administrator,2076350,4.0,4.0,5.0,3.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2fIKR0rMtRKOSVO,ARISE,2023,Municipality,public works director,2037125,,,,,,,,,,,,,,
+R_6PJ4IXcsuduSgxP,ARISE,2023,Municipality,public works director,2046000,2.0,4.0,1.0,3.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3CMXcjSZGRMrWzw,ARISE,2023,Municipality,Planning,2038175,,,,,,,,,,,,,,
+R_3ef7QkBZ3okkKD8,ARISE,2023,Municipality,public works director,2079950,4.0,,,,,,,,,,,,,
+R_3PLHwrWt1hYfRoH,ARISE,2023,Municipality,Planning,2031100,3.0,,,,1.0,,0.0,,1.0,,0.0,,0.0,
+R_1meE0hGtSRnxU07,ARISE,2023,Municipality,public works director,2067625,4.0,3.0,,,1.0,,1.0,,1.0,,0.0,,0.0,
+R_6EsCCQUTFD0kExA,ARISE,2023,Municipality,chief administrator,2079000,3.0,4.0,5.0,4.0,1.0,,0.0,,1.0,,1.0,,0.0,
+R_22qZj3xn7I2NBcl,ARISE,2023,Municipality,chief administrator,2043900,,,,,,,,,,,,,,
+R_1hZvylBUaO4SjDO,ARISE,2023,Municipality,Planning,2062700,5.0,4.0,,,1.0,,1.0,,1.0,,1.0,,0.0,
+R_7RelFbMlvzWHHvU,ARISE,2023,Municipality,chief administrator,2062700,4.0,4.0,2.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2flzv7OnjtIV3Yb,ARISE,2023,Municipality,chief administrator,2065925,,,,,,,,,,,,,,
+R_bOCRosWlaSgymsN,ARISE,2023,Municipality,Planning,2031125,,,,,,,,,,,,,,
+R_1yV4wjn4hstekNP,ARISE,2023,Municipality,chief administrator,2070800,2.0,5.0,,,1.0,,1.0,,1.0,,1.0,,0.0,
+R_3G2FrsTaDkBWhsN,ARISE,2023,Municipality,chief administrator,2018250,5.0,,,,1.0,,0.0,,1.0,,1.0,,0.0,
+R_22JMAylyiSfEaHs,ARISE,2023,Municipality,public works director,2062275,,,,,,,,,,,,,,
+R_1hWHIVKvYnBVbbN,ARISE,2023,Municipality,Planning,2015925,,,,,,,,,,,,,,
+R_9N4IwfceLrWDp5v,ARISE,2023,Municipality,chief administrator,2057625,4.0,,,,,,,,,,,,,
+R_3eq6TMfjACsPYVl,ARISE,2023,Municipality,public works director,2033200,5.0,,,,,,,,,,,,,
+R_24H3onUaroXRJmO,ARISE,2023,Municipality,chief administrator,2010600,2.0,4.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2Pvf4EpubRPVi9F,ARISE,2023,Municipality,public works director,2073300,3.0,4.0,,,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3k4ZMavHxB2O4DT,ARISE,2023,Municipality,Planning,2042875,,,,,,,,,,,,,,
+R_sF45F6mEcYajgfn,ARISE,2023,Municipality,chief administrator,2010475,3.0,,,,,,,,,,,,,
+R_2xMnOGTPla7Pq2g,ARISE,2023,Municipality,public works director,2005775,5.0,4.0,,,1.0,,1.0,,0.0,,1.0,,0.0,
+R_eOS1zf8ewFHUstX,ARISE,2023,Municipality,chief administrator,2032275,,,,,,,,,,,,,,
+R_XLC5Ccj0hG4D4yJ,ARISE,2023,Municipality,Public Works Director,2058250,1.0,2.0,,,1.0,,1.0,,1.0,,0.0,,1.0,
+R_1BR5LQnyh0rqNS1,ARISE,2023,Municipality,public works director,2047875,2.0,4.0,,,0.0,,0.0,,0.0,,0.0,,0.0,
+R_d0wfWntqc4JiLkJ,ARISE,2023,Municipality,Planning,2057575,4.0,5.0,,,1.0,,1.0,,0.0,,1.0,,1.0,
+R_12sFmslEqZnZ4We,ARISE,2023,Municipality,chief administrator,2039125,,,,,,,,,,,,,,
+R_3rSce2DJu17pPVW,ARISE,2023,Municipality,Emergency manager,20179,4.0,3.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_1LMSc5e0lig9yvL,ARISE,2023,Municipality,Emergency manager,20051,2.0,4.0,2.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2R7JSJ2Rijru7so,ARISE,2023,Municipality,Emergency manager,20027,4.0,3.0,5.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2EaQ9XQDnryP7zJ,ARISE,2023,Municipality,Emergency manager,20195,5.0,3.0,5.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2PAJ2LYPEsscsBi,ARISE,2023,Municipality,Emergency manager,20163,4.0,3.0,4.0,1.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2sb83zc9SDBaFhU,ARISE,2023,Municipality,Emergency manager,20043,5.0,3.0,5.0,4.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_2TpJYqtjMKU0Mk9,ARISE,2023,Municipality,Emergency manager,20161,3.0,4.0,2.0,3.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_De0H8dj8sohzQMp,ARISE,2023,Municipality,Emergency manager,20103,4.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_30udQkjTyfUMiQz,ARISE,2023,Municipality,Emergency manager,20115,5.0,3.0,2.0,3.0,1.0,,0.0,,1.0,,0.0,,1.0,
+R_b2coBKWhlZQx88p,ARISE,2023,Municipality,Emergency manager,20015,3.0,5.0,4.0,3.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_2Y8QZm0PwGoFJuT,ARISE,2023,Municipality,Emergency manager,20133,5.0,2.0,3.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_3nH5DoLqRfoOOlT,ARISE,2023,Municipality,Emergency manager,20119,4.0,4.0,3.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_0DrcCXXcQfTunXX,ARISE,2023,Municipality,Emergency manager,20171,1.0,4.0,3.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_1mQ36F3XEEw7URk,ARISE,2023,Municipality,Emergency manager,20203,4.0,3.0,1.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_1CHAZQpQzeENviW,ARISE,2023,Municipality,Emergency manager,20189,3.0,2.0,4.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1logza11M56SNa0,ARISE,2023,Municipality,Emergency manager,20055,4.0,4.0,2.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_T7zhv7pQvQuANvX,ARISE,2023,Municipality,Emergency manager,20057,5.0,3.0,3.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_3JxZ5nNIaj9UPbE,ARISE,2023,Municipality,Emergency manager,20031,3.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_0q4DX7ycHFbV43L,ARISE,2023,Municipality,Emergency manager,20145,3.0,3.0,3.0,1.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_O7QoXbFv73NNAiJ,ARISE,2023,Municipality,Emergency manager,20109,4.0,4.0,5.0,1.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_AMelcZKu9axaC8V,ARISE,2023,Municipality,Emergency manager,20087,2.0,4.0,3.0,2.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_1GJ11HTqeOuq4DD,ARISE,2023,Municipality,Emergency manager,20091,4.0,4.0,5.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_3lssnXVYR8vRtQY,ARISE,2023,Municipality,Emergency manager,20045,2.0,5.0,3.0,3.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_czKEmuaBmFhjpEl,ARISE,2023,Municipality,Emergency manager,20131,3.0,3.0,2.0,4.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_3MhVbTz9Jj510uu,ARISE,2023,Municipality,Emergency manager,20187,4.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2S2AXe82IeYz8Rj,ARISE,2023,Municipality,Emergency manager,20061,3.0,3.0,5.0,3.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_pK9hsE4te92b5It,ARISE,2023,Municipality,Emergency manager,20105,3.0,2.0,2.0,3.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_eXRO4Ui4zkQuwuJ,ARISE,2023,Municipality,Emergency manager,20067,3.0,3.0,2.0,3.0,0.0,,0.0,,0.0,,0.0,,0.0,
+R_1ojtt8D2u9yzi3I,ARISE,2023,Municipality,Emergency manager,20101,5.0,4.0,3.0,1.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_2tJ1sI4SfgPAxJa,ARISE,2023,Municipality,Emergency manager,20089,5.0,2.0,2.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_sCiYCP5ixMqa4Zr,ARISE,2023,Municipality,Emergency manager,20039,4.0,2.0,1.0,2.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_1NsHFaZefzX5mSO,ARISE,2023,Municipality,Emergency manager,20069,5.0,4.0,5.0,1.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_3hu5MqgeYyIbL64,ARISE,2023,Municipality,Emergency manager,20093,3.0,3.0,3.0,3.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_Yaj4u7baYk3E5gt,ARISE,2023,Municipality,Emergency manager,20173,3.0,4.0,2.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_3oT8mY3GlELJkst,ARISE,2023,Municipality,Emergency manager,20169,4.0,4.0,2.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_2CpKn9zSC5yxUEi,ARISE,2023,Municipality,Emergency manager,20035,3.0,3.0,2.0,4.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2wS6SrCIZZBkOzO,ARISE,2023,Municipality,Emergency manager,20029,4.0,4.0,2.0,4.0,1.0,,0.0,,1.0,,1.0,,0.0,
+R_1LYEz2MlOKm1FvP,ARISE,2023,Municipality,Emergency manager,20167,4.0,1.0,5.0,2.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_31LD4RRam4THL3F,ARISE,2023,Municipality,Emergency manager,20125,4.0,4.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_4MBmkeNEBwmhi8N,ARISE,2023,Municipality,Emergency manager,20151,3.0,,,,1.0,,1.0,,1.0,,1.0,,1.0,
+R_2OOz0xRfABObAgj,ARISE,2023,Municipality,Emergency manager,20017,,,,,,,,,,,,,,
+R_9naNVMJs0pQ195f,ARISE,2023,Municipality,Emergency manager,20117,5.0,,,,1.0,,1.0,,1.0,,1.0,,1.0,
+R_1Hp2itcCe46nbi3,ARISE,2023,Municipality,Emergency manager,20141,4.0,3.0,3.0,3.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_T6Hnb8EHj2cLn7H,ARISE,2023,Municipality,Finance,20041,3.0,4.0,1.0,3.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_3iwnkLlevvTamvM,ARISE,2023,Municipality,Finance,20045,3.0,5.0,3.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1lykQrtTqOy3uYx,ARISE,2023,Municipality,Finance,20121,5.0,4.0,2.0,4.0,1.0,,0.0,,1.0,,0.0,,1.0,
+R_3pfmz9JPZEHHoaK,ARISE,2023,Municipality,Finance,20173,5.0,,,,1.0,,0.0,,1.0,,1.0,,1.0,
+R_1ro8H8LxDJKUszd,ARISE,2023,Municipality,budget/financial manager,2015200,3.0,5.0,4.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1qfA5xBlrK1j2Aw,ARISE,2023,Municipality,budget/financial manager,2047225,4.0,4.0,3.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_233KtqtfAlKDpQY,ARISE,2023,Municipality,budget/financial manager,2000125,4.0,4.0,2.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2dEb8cVlHXcRlBH,ARISE,2023,Municipality,budget/financial manager,2002300,,,,,,,,,,,,,,
+R_3Ola0GEdQ8UTHsk,ARISE,2023,Municipality,budget/financial manager,2002675,3.0,4.0,5.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_1esLLLUJGTyQQy3,ARISE,2023,Municipality,budget/financial manager,2003150,5.0,4.0,2.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2cq3T2kV1KZESsI,ARISE,2023,Municipality,budget/financial manager,2005337,5.0,,,,1.0,,1.0,,1.0,,0.0,,1.0,
+R_22LdRtnVqT8Qfva,ARISE,2023,Municipality,budget/financial manager,2005600,3.0,4.0,5.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_dm0eodJ8keS5Gut,ARISE,2023,Municipality,budget/financial manager,2009200,4.0,3.0,1.0,2.0,1.0,,0.0,,1.0,,0.0,,0.0,
+R_2zr9alKWj9t9Mtk,ARISE,2023,Municipality,budget/financial manager,2012950,5.0,3.0,5.0,3.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_3nbZ14yKbJzQn5z,ARISE,2023,Municipality,budget/financial manager,2013275,5.0,4.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_xyj2AsQ866Gc4yR,ARISE,2023,Municipality,budget/financial manager,2013425,4.0,,,,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3EZufUHOHYJqkFJ,ARISE,2023,Municipality,budget/financial manager,2015075,3.0,5.0,5.0,3.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3PAXHDUl0IJWyh1,ARISE,2023,Municipality,budget/financial manager,2015100,3.0,5.0,2.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1KffyUX5Cy0reHS,ARISE,2023,Municipality,budget/financial manager,2015325,4.0,5.0,1.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_74AiPsMeVVzQavD,ARISE,2023,Municipality,budget/financial manager,2017800,,,,,,,,,,,,,,
+R_pEl1pM0yk5sliA9,ARISE,2023,Municipality,budget/financial manager,2018050,4.0,3.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_1odnPMDQ6Zp4JJo,ARISE,2023,Municipality,budget/financial manager,2018250,4.0,5.0,3.0,3.0,0.0,,1.0,,0.0,,0.0,,1.0,
+R_11d6meZi4jAE4me,ARISE,2023,Municipality,budget/financial manager,2018500,4.0,3.0,2.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1BXlCFaESpMG0ai,ARISE,2023,Municipality,budget/financial manager,2019300,,,,,,,,,,,,,,
+R_1QbceTcQ3cbQ0FP,ARISE,2023,Municipality,budget/financial manager,2020075,5.0,4.0,4.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_2QQn6MmJn8y16hp,ARISE,2023,Municipality,budget/financial manager,2021275,3.0,4.0,5.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_V3bNNrNwViKJlMl,ARISE,2023,Municipality,budget/financial manager,2024275,4.0,3.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,0.0,
+R_1Ky7NAt974nMVWE,ARISE,2023,Municipality,budget/financial manager,2024575,5.0,3.0,2.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_2dL1OmEsHwXJ9o6,ARISE,2023,Municipality,budget/financial manager,2025100,3.0,4.0,4.0,2.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_3hoxfqy38izF0q9,ARISE,2023,Municipality,budget/financial manager,2025375,5.0,5.0,3.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_vc4L0E9wNtou5tT,ARISE,2023,Municipality,budget/financial manager,2025425,4.0,4.0,3.0,4.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2xXo5sglAYoWIqs,ARISE,2023,Municipality,budget/financial manager,2026725,,,,,,,,,,,,,,
+R_1jxNG6OuLTppOBA,ARISE,2023,Municipality,budget/financial manager,2028675,3.0,4.0,5.0,2.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_3P83Fi05by7h8kG,ARISE,2023,Municipality,budget/financial manager,2029600,4.0,4.0,3.0,4.0,1.0,,1.0,,0.0,,1.0,,0.0,
+R_2wFzqKMD8BrIyiv,ARISE,2023,Municipality,budget/financial manager,2029875,,,,,,,,,,,,,,
+R_9EVfAjIX8pnQL6x,ARISE,2023,Municipality,budget/financial manager,2031125,,,,,,,,,,,,,,
+R_33EilcyEoPLoMNw,ARISE,2023,Municipality,budget/financial manager,2035750,4.0,4.0,3.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_T01byMtsnDIt3A5,ARISE,2023,Municipality,budget/financial manager,2039075,3.0,5.0,1.0,4.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_1dntpWZqcVbQRX4,ARISE,2023,Municipality,budget/financial manager,2039450,3.0,4.0,,,1.0,,0.0,,0.0,,0.0,,0.0,
+R_2XbKStXk8ZFcoRH,ARISE,2023,Municipality,budget/financial manager,2043950,5.0,,,,,,,,,,,,,
+R_2QQB0Tmt8vFsj4j,ARISE,2023,Municipality,budget/financial manager,2046000,3.0,5.0,2.0,3.0,1.0,,0.0,,0.0,,1.0,,1.0,
+R_1jB3ZHdIIrF9n6V,ARISE,2023,Municipality,budget/financial manager,2047350,3.0,5.0,5.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_2w48WoYEemGlwKW,ARISE,2023,Municipality,budget/financial manager,2047875,2.0,5.0,3.0,2.0,1.0,,1.0,,1.0,,0.0,,0.0,
+R_2SvtWxVIX7I1AuC,ARISE,2023,Municipality,budget/financial manager,2050475,4.0,4.0,3.0,2.0,1.0,,1.0,,1.0,,1.0,,0.0,
+R_2XoqDmPshfTyNZP,ARISE,2023,Municipality,budget/financial manager,2051500,3.0,4.0,2.0,3.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_e3r1eB7JcE4Dxeh,ARISE,2023,Municipality,budget/financial manager,2052000,4.0,5.0,4.0,4.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_2wAMv6cf45NtV7G,ARISE,2023,Municipality,budget/financial manager,2054250,5.0,4.0,5.0,2.0,1.0,,0.0,,0.0,,1.0,,1.0,
+R_2VmYRKxv9GDtnUG,ARISE,2023,Municipality,budget/financial manager,2055100,5.0,3.0,,,0.0,,0.0,,0.0,,0.0,,0.0,
+R_1I6phhz0rlz66yi,ARISE,2023,Municipality,budget/financial manager,2056150,,,,,,,,,,,,,,
+R_2e9gNFSghuJCwZw,ARISE,2023,Municipality,budget/financial manager,2060825,4.0,5.0,3.0,4.0,1.0,,1.0,,0.0,,1.0,,1.0,
+R_3fUUWf7auDE5q6W,ARISE,2023,Municipality,budget/financial manager,2061250,,,,,,,,,,,,,,
+R_22kTOgLzjhsgHuJ,ARISE,2023,Municipality,budget/financial manager,2061825,2.0,5.0,,,1.0,,1.0,,1.0,,1.0,,1.0,
+R_xE04b9EBF3d9WI9,ARISE,2023,Municipality,budget/financial manager,2062200,,,,,,,,,,,,,,
+R_1JPlZWNDpNcfIVf,ARISE,2023,Municipality,budget/financial manager,2064500,2.0,5.0,2.0,4.0,0.0,,1.0,,1.0,,1.0,,0.0,
+R_2v30WrHHjH6ld3g,ARISE,2023,Municipality,budget/financial manager,2065925,1.0,4.0,,,1.0,,1.0,,0.0,,0.0,,0.0,
+R_Xq6xlYIcAEWkmd3,ARISE,2023,Municipality,budget/financial manager,2066750,2.0,3.0,1.0,1.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_3P7BL2zhRITbXdZ,ARISE,2023,Municipality,budget/financial manager,2067625,4.0,4.0,4.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3P3KPd61ZAbyEcp,ARISE,2023,Municipality,budget/financial manager,2070800,4.0,4.0,3.0,4.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_3lVTcOtLDxp8pYB,ARISE,2023,Municipality,budget/financial manager,2073250,3.0,5.0,2.0,4.0,1.0,,1.0,,0.0,,0.0,,1.0,
+R_1mDdzNg2lqED0D6,ARISE,2023,Municipality,budget/financial manager,2073300,4.0,2.0,2.0,4.0,1.0,,1.0,,1.0,,0.0,,1.0,
+R_2TQPD2e2bPnFHU4,ARISE,2023,Municipality,budget/financial manager,2075825,5.0,4.0,5.0,2.0,1.0,,1.0,,0.0,,0.0,,0.0,
+R_1BQxSHCK82sEzp7,ARISE,2023,Municipality,budget/financial manager,2075950,3.0,4.0,5.0,2.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_2cd59g6BXzub7Q2,ARISE,2023,Municipality,budget/financial manager,2077500,3.0,3.0,2.0,4.0,1.0,,0.0,,0.0,,0.0,,1.0,
+R_usRHwrOMIf9d0Gd,ARISE,2023,Municipality,budget/financial manager,2080700,4.0,3.0,2.0,2.0,1.0,,0.0,,0.0,,1.0,,0.0,
+R_8BsIgitesPJCZX3,ARISE,2023,Municipality,budget/financial manager,2005500,3.0,3.0,3.0,2.0,0.0,,1.0,,0.0,,0.0,,0.0,
+R_33EHrqsabJp4sx4,ARISE,2023,Municipality,budget/financial manager,2026725,3.0,5.0,4.0,4.0,1.0,,1.0,,1.0,,1.0,,1.0,
+R_3fQ3zOWZDQGQI8C,ARISE,2023,Municipality,budget/financial manager,2049925,4.0,4.0,4.0,3.0,1.0,,1.0,,0.0,,0.0,,0.0,
+100203,CivicPulse,2025,Municipality,County/Municipal Policymaker,2056450,4.0,2.0,2.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+100799,CivicPulse,2025,Municipality,County/Municipal Policymaker,2044200,4.0,3.0,,,,,,,,,,,,
+108545,CivicPulse,2025,Municipality,County/Municipal Policymaker,2073250,2.0,4.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+111722,CivicPulse,2025,Municipality,County/Municipal Policymaker,2076000,4.0,4.0,,,,,,,,,,,,
+113753,CivicPulse,2025,Municipality,County/Municipal Policymaker,2019825,1.0,5.0,2.0,3.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+114192,CivicPulse,2025,Municipality,County/Municipal Policymaker,2036000,4.0,3.0,2.0,4.0,,,,,,,1.0,0.0,1.0,0.0
+115764,CivicPulse,2025,County,County/Municipal Policymaker,,4.0,,,,,,,,,,,,,
+116765,CivicPulse,2025,Municipality,County/Municipal Policymaker,2003150,3.0,4.0,3.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+117409,CivicPulse,2025,County,Civil Service Leader,,4.0,4.0,3.0,3.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0
+118316,CivicPulse,2025,Municipality,County/Municipal Policymaker,2033875,3.0,4.0,,,,,,,,,,,,
+118702,CivicPulse,2025,County,County/Municipal Policymaker,,2.0,4.0,4.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+119617,CivicPulse,2025,Municipality,County/Municipal Policymaker,2034300,3.0,5.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+119998,CivicPulse,2025,Municipality,Civil Service Leader,2026875,3.0,3.0,2.0,4.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0
+121325,CivicPulse,2025,Municipality,County/Municipal Policymaker,2025425,4.0,5.0,3.0,3.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0
+122196,CivicPulse,2025,Municipality,County/Municipal Policymaker,2031125,1.0,4.0,,,,,,,,,,,,
+124196,CivicPulse,2025,Municipality,Civil Service Leader,2062025,4.0,,,,,,,,,,,,,
+124553,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,4.0,4.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0
+126163,CivicPulse,2025,County,County/Municipal Policymaker,,2.0,5.0,,,,,,,,,,,,
+136171,CivicPulse,2025,Municipality,Civil Service Leader,2062700,3.0,,,,,,,,,,,,,
+138162,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,3.0,4.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+139668,CivicPulse,2025,Water Special District,Civil Service Leader,,3.0,,,,,,,,,,,,,
+142112,CivicPulse,2025,Municipality,County/Municipal Policymaker,,,4.0,,,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0
+142526,CivicPulse,2025,County,Civil Service Leader,,2.0,3.0,,,1.0,1.0,,,,,1.0,1.0,0.0,0.0
+142621,CivicPulse,2025,Municipality,Civil Service Leader,2012925,5.0,2.0,2.0,2.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
+144713,CivicPulse,2025,Municipality,County/Municipal Policymaker,2006500,5.0,4.0,,,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+145594,CivicPulse,2025,Water Special District,Civil Service Leader,,4.0,4.0,3.0,4.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+148248,CivicPulse,2025,County,Civil Service Leader,,2.0,4.0,4.0,3.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0
+149941,CivicPulse,2025,Municipality,County/Municipal Policymaker,2043350,4.0,4.0,3.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+150404,CivicPulse,2025,Municipality,Civil Service Leader,2005600,4.0,4.0,5.0,2.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0
+150631,CivicPulse,2025,Water Special District,Civil Service Leader,,3.0,3.0,5.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0
+151807,CivicPulse,2025,Water Special District,Civil Service Leader,,3.0,4.0,5.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+151877,CivicPulse,2025,Municipality,Civil Service Leader,2075825,4.0,4.0,,,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0
+155843,CivicPulse,2025,Municipality,County/Municipal Policymaker,2029600,4.0,4.0,2.0,4.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+156906,CivicPulse,2025,County,Civil Service Leader,,2.0,3.0,2.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+158872,CivicPulse,2025,Municipality,County/Municipal Policymaker,2026725,4.0,4.0,2.0,3.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0
+159513,CivicPulse,2025,County,County/Municipal Policymaker,,2.0,,,,,,,,,,,,,
+162980,CivicPulse,2025,Municipality,Civil Service Leader,2020075,4.0,3.0,5.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+163949,CivicPulse,2025,Municipality,County/Municipal Policymaker,2062025,2.0,4.0,4.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0
+168363,CivicPulse,2025,Municipality,Civil Service Leader,2073250,3.0,3.0,5.0,2.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0
+171021,CivicPulse,2025,Municipality,County/Municipal Policymaker,2049925,3.0,5.0,5.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+171748,CivicPulse,2025,Housing Special District,Civil Service Leader,,2.0,4.0,,,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+172085,CivicPulse,2025,Municipality,Civil Service Leader,2052000,2.0,,,,,,,,,,,,,
+172300,CivicPulse,2025,County,County/Municipal Policymaker,,4.0,3.0,5.0,3.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+173074,CivicPulse,2025,Municipality,Civil Service Leader,2033450,5.0,2.0,4.0,3.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0
+176088,CivicPulse,2025,Water Special District,Civil Service Leader,,2.0,2.0,,,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+176952,CivicPulse,2025,Municipality,County/Municipal Policymaker,2053375,1.0,5.0,4.0,2.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+178421,CivicPulse,2025,Water Special District,Civil Service Leader,,1.0,5.0,,,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+184442,CivicPulse,2025,Municipality,Civil Service Leader,2065600,2.0,4.0,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+187248,CivicPulse,2025,Municipality,Civil Service Leader,2048800,2.0,,,,,,,,,,,,,
+189215,CivicPulse,2025,Municipality,County/Municipal Policymaker,2074525,2.0,4.0,2.0,4.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0
+191757,CivicPulse,2025,Municipality,Civil Service Leader,2077500,3.0,2.0,5.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+193128,CivicPulse,2025,Municipality,County/Municipal Policymaker,2054250,2.0,4.0,1.0,2.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+195509,CivicPulse,2025,Municipality,County/Municipal Policymaker,2036000,3.0,3.0,4.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+195797,CivicPulse,2025,Municipality,Civil Service Leader,2068200,3.0,3.0,,,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+199041,CivicPulse,2025,Municipality,County/Municipal Policymaker,2073300,3.0,,,,,,,,,,,,,
+201095,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,3.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+201908,CivicPulse,2025,Municipality,County/Municipal Policymaker,2015075,4.0,5.0,5.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+204258,CivicPulse,2025,Municipality,County/Municipal Policymaker,,4.0,2.0,4.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+207847,CivicPulse,2025,Municipality,County/Municipal Policymaker,2003250,4.0,3.0,3.0,2.0,,,,,,,1.0,0.0,0.0,0.0
+210306,CivicPulse,2025,Municipality,Civil Service Leader,2063600,3.0,3.0,3.0,3.0,1.0,1.0,,,1.0,1.0,1.0,1.0,,
+211601,CivicPulse,2025,County,County/Municipal Policymaker,,2.0,5.0,,,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0
+212601,CivicPulse,2025,Water Special District,Civil Service Leader,,3.0,3.0,5.0,3.0,1.0,0.0,,,1.0,0.0,0.0,0.0,0.0,0.0
+213524,CivicPulse,2025,Municipality,County/Municipal Policymaker,2041375,2.0,4.0,3.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0
+216085,CivicPulse,2025,Municipality,County/Municipal Policymaker,2054250,2.0,4.0,3.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+217708,CivicPulse,2025,Municipality,Civil Service Leader,2036225,4.0,3.0,,,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0
+218391,CivicPulse,2025,Municipality,Civil Service Leader,2054250,3.0,3.0,,,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+218505,CivicPulse,2025,Municipality,Civil Service Leader,2010375,3.0,2.0,1.0,4.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+221749,CivicPulse,2025,County,Civil Service Leader,,4.0,3.0,5.0,2.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0
+221846,CivicPulse,2025,Municipality,Civil Service Leader,2005775,3.0,,,,,,,,,,,,,
+221889,CivicPulse,2025,Municipality,County/Municipal Policymaker,2076475,3.0,2.0,2.0,4.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0
+222884,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,,,1.0,1.0,,,1.0,0.0,1.0,0.0,1.0,1.0
+222908,CivicPulse,2025,Municipality,Civil Service Leader,2053550,4.0,2.0,2.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+223672,CivicPulse,2025,Municipality,County/Municipal Policymaker,2012500,3.0,3.0,3.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+224281,CivicPulse,2025,Municipality,County/Municipal Policymaker,2050475,4.0,,,,,,,,,,,,,
+227672,CivicPulse,2025,County,Civil Service Leader,,3.0,3.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0
+227817,CivicPulse,2025,County,County/Municipal Policymaker,,2.0,5.0,2.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+228678,CivicPulse,2025,Municipality,Civil Service Leader,2039000,5.0,3.0,4.0,4.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0
+228841,CivicPulse,2025,Water Special District,Civil Service Leader,,3.0,4.0,2.0,2.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0
+229576,CivicPulse,2025,County,Civil Service Leader,,5.0,3.0,5.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0
+231920,CivicPulse,2025,County,Civil Service Leader,,4.0,3.0,3.0,3.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0
+232080,CivicPulse,2025,Municipality,Civil Service Leader,2041375,3.0,,,,,,,,,,,,,
+232452,CivicPulse,2025,County,County/Municipal Policymaker,,4.0,,,,,,,,,,,,,
+234014,CivicPulse,2025,Municipality,Civil Service Leader,2048750,2.0,4.0,,,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+234764,CivicPulse,2025,Municipality,Civil Service Leader,2051825,3.0,4.0,2.0,3.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0
+235056,CivicPulse,2025,Municipality,County/Municipal Policymaker,2005925,4.0,3.0,2.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+235255,CivicPulse,2025,Municipality,County/Municipal Policymaker,2015325,4.0,2.0,2.0,4.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+236032,CivicPulse,2025,Municipality,County/Municipal Policymaker,2044200,3.0,,,,,,,,,,,,,
+236619,CivicPulse,2025,Municipality,County/Municipal Policymaker,2031100,1.0,5.0,,,1.0,1.0,,,1.0,0.0,1.0,1.0,,
+238149,CivicPulse,2025,Municipality,County/Municipal Policymaker,2043525,4.0,4.0,5.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+238967,CivicPulse,2025,Municipality,County/Municipal Policymaker,2052575,3.0,5.0,,,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+239492,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,,,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+240340,CivicPulse,2025,Municipality,County/Municipal Policymaker,2003150,2.0,4.0,5.0,2.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+243286,CivicPulse,2025,Municipality,County/Municipal Policymaker,2009400,2.0,4.0,5.0,3.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+244528,CivicPulse,2025,Municipality,County/Municipal Policymaker,2077550,1.0,,,,,,,,,,,,,
+244709,CivicPulse,2025,Municipality,Civil Service Leader,2031675,4.0,3.0,5.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+245239,CivicPulse,2025,Water Special District,Civil Service Leader,,5.0,1.0,,,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+246624,CivicPulse,2025,Municipality,Civil Service Leader,,2.0,4.0,5.0,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+249867,CivicPulse,2025,Municipality,Civil Service Leader,2014600,2.0,3.0,,,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0
+250233,CivicPulse,2025,Municipality,County/Municipal Policymaker,2053200,3.0,4.0,3.0,4.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0
+252473,CivicPulse,2025,Municipality,County/Municipal Policymaker,2053775,3.0,5.0,2.0,4.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0
+253965,CivicPulse,2025,County,Civil Service Leader,,3.0,4.0,5.0,4.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0
+254150,CivicPulse,2025,County,County/Municipal Policymaker,,3.0,4.0,3.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0
+254322,CivicPulse,2025,Municipality,Civil Service Leader,2031850,3.0,2.0,3.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+255908,CivicPulse,2025,Municipality,Civil Service Leader,2022700,2.0,5.0,,,,,,,,,,,,
+257270,CivicPulse,2025,Municipality,County/Municipal Policymaker,2074525,2.0,,,,,,,,,,,,,
+259890,CivicPulse,2025,Municipality,County/Municipal Policymaker,2043350,3.0,4.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+259916,CivicPulse,2025,Municipality,County/Municipal Policymaker,2058500,5.0,3.0,5.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+262144,CivicPulse,2025,Municipality,County/Municipal Policymaker,2034300,1.0,3.0,1.0,4.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+265084,CivicPulse,2025,Municipality,County/Municipal Policymaker,2053200,3.0,4.0,2.0,3.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0
+266459,CivicPulse,2025,Municipality,County/Municipal Policymaker,2038900,3.0,4.0,3.0,4.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+266873,CivicPulse,2025,Municipality,County/Municipal Policymaker,2044250,4.0,2.0,3.0,4.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+267899,CivicPulse,2025,Municipality,County/Municipal Policymaker,,1.0,3.0,3.0,4.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+269016,CivicPulse,2025,Municipality,Civil Service Leader,2047350,2.0,5.0,5.0,4.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+269837,CivicPulse,2025,Municipality,Civil Service Leader,2058250,1.0,3.0,3.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+270680,CivicPulse,2025,Municipality,County/Municipal Policymaker,2070357,3.0,3.0,3.0,4.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0
+271172,CivicPulse,2025,Municipality,County/Municipal Policymaker,2019825,2.0,4.0,3.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+275059,CivicPulse,2025,Housing Special District,Civil Service Leader,,3.0,2.0,,,1.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+275455,CivicPulse,2025,Municipality,County/Municipal Policymaker,2002900,3.0,,,,,,,,,,,,,
+277659,CivicPulse,2025,Municipality,Civil Service Leader,2054250,4.0,4.0,5.0,2.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+278827,CivicPulse,2025,Municipality,County/Municipal Policymaker,2052575,2.0,4.0,5.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+279806,CivicPulse,2025,Municipality,County/Municipal Policymaker,2057575,3.0,5.0,3.0,4.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+280044,CivicPulse,2025,Municipality,County/Municipal Policymaker,2053200,2.0,3.0,1.0,3.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0
+280431,CivicPulse,2025,Municipality,County/Municipal Policymaker,2060825,2.0,5.0,,,1.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0
+282818,CivicPulse,2025,Housing Special District,Civil Service Leader,,3.0,,,,,,,,,,,,,
+283401,CivicPulse,2025,Municipality,Civil Service Leader,2043525,4.0,3.0,2.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+283508,CivicPulse,2025,Municipality,County/Municipal Policymaker,2026300,4.0,4.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0
+285212,CivicPulse,2025,Municipality,County/Municipal Policymaker,2038650,3.0,4.0,5.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0
+286136,CivicPulse,2025,Municipality,Civil Service Leader,2034300,3.0,3.0,,,,,,,,,,,,
+286676,CivicPulse,2025,Municipality,Civil Service Leader,2002300,4.0,5.0,4.0,3.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+289300,CivicPulse,2025,Municipality,County/Municipal Policymaker,,5.0,3.0,,,,,,,,,,,,
+294632,CivicPulse,2025,Municipality,County/Municipal Policymaker,2067625,3.0,3.0,2.0,4.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+294837,CivicPulse,2025,County,Civil Service Leader,,4.0,4.0,5.0,3.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0
+295920,CivicPulse,2025,Municipality,Civil Service Leader,2000125,4.0,2.0,3.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0
+298723,CivicPulse,2025,Municipality,County/Municipal Policymaker,2003100,5.0,3.0,3.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+298927,CivicPulse,2025,Municipality,County/Municipal Policymaker,2043525,5.0,2.0,2.0,2.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0

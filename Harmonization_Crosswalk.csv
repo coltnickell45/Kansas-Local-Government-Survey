@@ -1,0 +1,10 @@
+harmonized_variable,arise_source,civicpulse_source,harmonized_coding,recode_rule
+workforce_challenge,Q8,Workforce_SC,1-5 (Not at all ... Extremely challenging),Identical 1-5 coding; ARISE wording adds 'hire'
+fiscal_condition,Q119,Condition_SC,1-5 (Very poor ... Excellent),Identical 1-5 coding
+tenure,Q29,Tenure_SC,1 <1 yr; 2 1-5 yrs; 3 5-10 yrs; 4 10-15 yrs; 5 15+ yrs,"ARISE 1,3,4,5,6 -> 1-5; CivicPulse unchanged"
+education,Q30,Education_SC,1 HS or less; 2 Some college/2-yr/trade; 3 4-yr degree; 4 Graduate degree,"ARISE 1,2->1; 3,4->2; 5->3; 6->4. CivicPulse 1,2->1; 3,4->2; 5,6->3; 7->4"
+early_warning,Q9_Early warning,Services_GR_early,1 available; 0 not available,CivicPulse: any provider (1-4)=1; 5 only=0; 5 with a provider=missing. ARISE breakoffs=missing
+backup_electricity,Q9_Backup electric,Services_GR_backup,1 available; 0 not available,Same rule as early_warning
+evacuation_plan,Q9_Evacuation route or plan,Services_GR_evac,1 available; 0 not available,Same rule as early_warning
+utility_assistance,Q9_Financial assistance for low-income shut-offs,Services_GR_financial,1 available; 0 not available,Same rule as early_warning
+heating_cooling,Q9_Heating or cooling stations,Services_GR_heating,1 available; 0 not available,Same rule as early_warning
